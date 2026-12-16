@@ -374,8 +374,7 @@ bpms:
 lblms:
   LBLM10A:
     controls_information:
-      PVs:
-        i0_loss: LBLM:DOG:381:A:I0_LOSS
+      PVs: {}
       control_name: LBLM:DOG:381:A
     metadata:
       area: DOG
@@ -398,7 +397,14 @@ lblms:
 magnets:
   BCXDLD1:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:402:BACT
+        bcon: BEND:DOG:402:BCON
+        bctrl: BEND:DOG:402:BCTRL
+        bdes: BEND:DOG:402:BDES
+        bmax: BEND:DOG:402:BMAX
+        bmin: BEND:DOG:402:BMIN
+        ctrl: BEND:DOG:402:CTRL
       control_name: BEND:DOG:402
     metadata:
       area: DOG
@@ -424,7 +430,14 @@ magnets:
       type: BEND
   BCXDLD2:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:404:BACT
+        bcon: BEND:DOG:404:BCON
+        bctrl: BEND:DOG:404:BCTRL
+        bdes: BEND:DOG:404:BDES
+        bmax: BEND:DOG:404:BMAX
+        bmin: BEND:DOG:404:BMIN
+        ctrl: BEND:DOG:404:CTRL
       control_name: BEND:DOG:404
     metadata:
       area: DOG
@@ -450,7 +463,14 @@ magnets:
       type: BEND
   BCXDLD3:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:406:BACT
+        bcon: BEND:DOG:406:BCON
+        bctrl: BEND:DOG:406:BCTRL
+        bdes: BEND:DOG:406:BDES
+        bmax: BEND:DOG:406:BMAX
+        bmin: BEND:DOG:406:BMIN
+        ctrl: BEND:DOG:406:CTRL
       control_name: BEND:DOG:406
     metadata:
       area: DOG
@@ -476,7 +496,14 @@ magnets:
       type: BEND
   BCXDLD4:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:408:BACT
+        bcon: BEND:DOG:408:BCON
+        bctrl: BEND:DOG:408:BCTRL
+        bdes: BEND:DOG:408:BDES
+        bmax: BEND:DOG:408:BMAX
+        bmin: BEND:DOG:408:BMIN
+        ctrl: BEND:DOG:408:CTRL
       control_name: BEND:DOG:408
     metadata:
       area: DOG
@@ -502,7 +529,14 @@ magnets:
       type: BEND
   BCXDLU1:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:102:BACT
+        bcon: BEND:DOG:102:BCON
+        bctrl: BEND:DOG:102:BCTRL
+        bdes: BEND:DOG:102:BDES
+        bmax: BEND:DOG:102:BMAX
+        bmin: BEND:DOG:102:BMIN
+        ctrl: BEND:DOG:102:CTRL
       control_name: BEND:DOG:102
     metadata:
       area: DOG
@@ -528,7 +562,14 @@ magnets:
       type: BEND
   BCXDLU2:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:104:BACT
+        bcon: BEND:DOG:104:BCON
+        bctrl: BEND:DOG:104:BCTRL
+        bdes: BEND:DOG:104:BDES
+        bmax: BEND:DOG:104:BMAX
+        bmin: BEND:DOG:104:BMIN
+        ctrl: BEND:DOG:104:CTRL
       control_name: BEND:DOG:104
     metadata:
       area: DOG
@@ -653,7 +694,14 @@ magnets:
       type: BEND
   BRB2:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: BEND:DOG:400:BACT
+        bcon: BEND:DOG:400:BCON
+        bctrl: BEND:DOG:400:BCTRL
+        bdes: BEND:DOG:400:BDES
+        bmax: BEND:DOG:400:BMAX
+        bmin: BEND:DOG:400:BMIN
+        ctrl: BEND:DOG:400:CTRL
       control_name: BEND:DOG:400
     metadata:
       area: DOG
@@ -679,14 +727,7 @@ magnets:
       type: BEND
   QBP10:
     controls_information:
-      PVs:
-        bact: QUAD:DOG:575:BACT
-        bcon: QUAD:DOG:575:BCON
-        bctrl: QUAD:DOG:575:BCTRL
-        bdes: QUAD:DOG:575:BDES
-        bmax: QUAD:DOG:575:BMAX
-        bmin: QUAD:DOG:575:BMIN
-        ctrl: QUAD:DOG:575:CTRL
+      PVs: {}
       control_name: QUAD:DOG:575
     metadata:
       area: DOG
@@ -696,14 +737,7 @@ magnets:
       type: QUAD
   QBP11:
     controls_information:
-      PVs:
-        bact: QUAD:DOG:740:BACT
-        bcon: QUAD:DOG:740:BCON
-        bctrl: QUAD:DOG:740:BCTRL
-        bdes: QUAD:DOG:740:BDES
-        bmax: QUAD:DOG:740:BMAX
-        bmin: QUAD:DOG:740:BMIN
-        ctrl: QUAD:DOG:740:CTRL
+      PVs: {}
       control_name: QUAD:DOG:740
     metadata:
       area: DOG
@@ -713,14 +747,7 @@ magnets:
       type: QUAD
   QBP12:
     controls_information:
-      PVs:
-        bact: QUAD:DOG:910:BACT
-        bcon: QUAD:DOG:910:BCON
-        bctrl: QUAD:DOG:910:BCTRL
-        bdes: QUAD:DOG:910:BDES
-        bmax: QUAD:DOG:910:BMAX
-        bmin: QUAD:DOG:910:BMIN
-        ctrl: QUAD:DOG:910:CTRL
+      PVs: {}
       control_name: QUAD:DOG:910
     metadata:
       area: DOG
@@ -730,7 +757,14 @@ magnets:
       type: QUAD
   QDOG1:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:130:BACT
+        bcon: QUAD:DOG:130:BCON
+        bctrl: QUAD:DOG:130:BCTRL
+        bdes: QUAD:DOG:130:BDES
+        bmax: QUAD:DOG:130:BMAX
+        bmin: QUAD:DOG:130:BMIN
+        ctrl: QUAD:DOG:130:CTRL
       control_name: QUAD:DOG:130
     metadata:
       area: DOG
@@ -822,7 +856,14 @@ magnets:
       type: QUAD
   QDOG4:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:235:BACT
+        bcon: QUAD:DOG:235:BCON
+        bctrl: QUAD:DOG:235:BCTRL
+        bdes: QUAD:DOG:235:BDES
+        bmax: QUAD:DOG:235:BMAX
+        bmin: QUAD:DOG:235:BMIN
+        ctrl: QUAD:DOG:235:CTRL
       control_name: QUAD:DOG:235
     metadata:
       area: DOG
@@ -848,7 +889,14 @@ magnets:
       type: QUAD
   QDOG5:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:270:BACT
+        bcon: QUAD:DOG:270:BCON
+        bctrl: QUAD:DOG:270:BCTRL
+        bdes: QUAD:DOG:270:BDES
+        bmax: QUAD:DOG:270:BMAX
+        bmin: QUAD:DOG:270:BMIN
+        ctrl: QUAD:DOG:270:CTRL
       control_name: QUAD:DOG:270
     metadata:
       area: DOG
@@ -874,7 +922,14 @@ magnets:
       type: QUAD
   QDOG6:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:310:BACT
+        bcon: QUAD:DOG:310:BCON
+        bctrl: QUAD:DOG:310:BCTRL
+        bdes: QUAD:DOG:310:BDES
+        bmax: QUAD:DOG:310:BMAX
+        bmin: QUAD:DOG:310:BMIN
+        ctrl: QUAD:DOG:310:CTRL
       control_name: QUAD:DOG:310
     metadata:
       area: DOG
@@ -900,7 +955,14 @@ magnets:
       type: QUAD
   QDOG7:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:340:BACT
+        bcon: QUAD:DOG:340:BCON
+        bctrl: QUAD:DOG:340:BCTRL
+        bdes: QUAD:DOG:340:BDES
+        bmax: QUAD:DOG:340:BMAX
+        bmin: QUAD:DOG:340:BMIN
+        ctrl: QUAD:DOG:340:CTRL
       control_name: QUAD:DOG:340
     metadata:
       area: DOG
@@ -926,7 +988,14 @@ magnets:
       type: QUAD
   QDOG8:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:380:BACT
+        bcon: QUAD:DOG:380:BCON
+        bctrl: QUAD:DOG:380:BCTRL
+        bdes: QUAD:DOG:380:BDES
+        bmax: QUAD:DOG:380:BMAX
+        bmin: QUAD:DOG:380:BMIN
+        ctrl: QUAD:DOG:380:CTRL
       control_name: QUAD:DOG:380
     metadata:
       area: DOG
@@ -952,7 +1021,14 @@ magnets:
       type: QUAD
   QL1P:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:430:BACT
+        bcon: QUAD:DOG:430:BCON
+        bctrl: QUAD:DOG:430:BCTRL
+        bdes: QUAD:DOG:430:BDES
+        bmax: QUAD:DOG:430:BMAX
+        bmin: QUAD:DOG:430:BMIN
+        ctrl: QUAD:DOG:430:CTRL
       control_name: QUAD:DOG:430
     metadata:
       area: DOG
@@ -978,7 +1054,14 @@ magnets:
       type: QUAD
   QL2P:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:520:BACT
+        bcon: QUAD:DOG:520:BCON
+        bctrl: QUAD:DOG:520:BCTRL
+        bdes: QUAD:DOG:520:BDES
+        bmax: QUAD:DOG:520:BMAX
+        bmin: QUAD:DOG:520:BMIN
+        ctrl: QUAD:DOG:520:CTRL
       control_name: QUAD:DOG:520
     metadata:
       area: DOG
@@ -1004,7 +1087,14 @@ magnets:
       type: QUAD
   QL3P:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:540:BACT
+        bcon: QUAD:DOG:540:BCON
+        bctrl: QUAD:DOG:540:BCTRL
+        bdes: QUAD:DOG:540:BDES
+        bmax: QUAD:DOG:540:BMAX
+        bmin: QUAD:DOG:540:BMIN
+        ctrl: QUAD:DOG:540:CTRL
       control_name: QUAD:DOG:540
     metadata:
       area: DOG
@@ -1030,7 +1120,14 @@ magnets:
       type: QUAD
   QL4P:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: QUAD:DOG:850:BACT
+        bcon: QUAD:DOG:850:BCON
+        bctrl: QUAD:DOG:850:BCTRL
+        bdes: QUAD:DOG:850:BDES
+        bmax: QUAD:DOG:850:BMAX
+        bmin: QUAD:DOG:850:BMIN
+        ctrl: QUAD:DOG:850:CTRL
       control_name: QUAD:DOG:850
     metadata:
       area: DOG
@@ -1056,14 +1153,7 @@ magnets:
       type: QUAD
   QL5P:
     controls_information:
-      PVs:
-        bact: QUAD:DOG:405:BACT
-        bcon: QUAD:DOG:405:BCON
-        bctrl: QUAD:DOG:405:BCTRL
-        bdes: QUAD:DOG:405:BDES
-        bmax: QUAD:DOG:405:BMAX
-        bmin: QUAD:DOG:405:BMIN
-        ctrl: QUAD:DOG:405:CTRL
+      PVs: {}
       control_name: QUAD:DOG:405
     metadata:
       area: DOG
@@ -1090,14 +1180,7 @@ magnets:
       type: XCOR
   XCBP11:
     controls_information:
-      PVs:
-        bact: XCOR:DOG:744:BACT
-        bcon: XCOR:DOG:744:BCON
-        bctrl: XCOR:DOG:744:BCTRL
-        bdes: XCOR:DOG:744:BDES
-        bmax: XCOR:DOG:744:BMAX
-        bmin: XCOR:DOG:744:BMIN
-        ctrl: XCOR:DOG:744:CTRL
+      PVs: {}
       control_name: XCOR:DOG:744
     metadata:
       area: DOG
@@ -1107,7 +1190,14 @@ magnets:
       type: XCOR
   XCDOG1:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: XCOR:DOG:126:BACT
+        bcon: XCOR:DOG:126:BCON
+        bctrl: XCOR:DOG:126:BCTRL
+        bdes: XCOR:DOG:126:BDES
+        bmax: XCOR:DOG:126:BMAX
+        bmin: XCOR:DOG:126:BMIN
+        ctrl: XCOR:DOG:126:CTRL
       control_name: XCOR:DOG:126
     metadata:
       area: DOG
@@ -1339,14 +1429,7 @@ magnets:
       type: XCOR
   YCBP10:
     controls_information:
-      PVs:
-        bact: YCOR:DOG:577:BACT
-        bcon: YCOR:DOG:577:BCON
-        bctrl: YCOR:DOG:577:BCTRL
-        bdes: YCOR:DOG:577:BDES
-        bmax: YCOR:DOG:577:BMAX
-        bmin: YCOR:DOG:577:BMIN
-        ctrl: YCOR:DOG:577:CTRL
+      PVs: {}
       control_name: YCOR:DOG:577
     metadata:
       area: DOG
@@ -1356,14 +1439,7 @@ magnets:
       type: YCOR
   YCBP12:
     controls_information:
-      PVs:
-        bact: YCOR:DOG:911:BACT
-        bcon: YCOR:DOG:911:BCON
-        bctrl: YCOR:DOG:911:BCTRL
-        bdes: YCOR:DOG:911:BDES
-        bmax: YCOR:DOG:911:BMAX
-        bmin: YCOR:DOG:911:BMIN
-        ctrl: YCOR:DOG:911:CTRL
+      PVs: {}
       control_name: YCOR:DOG:911
     metadata:
       area: DOG
@@ -1373,7 +1449,14 @@ magnets:
       type: YCOR
   YCDOG0:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: YCOR:DOG:117:BACT
+        bcon: YCOR:DOG:117:BCON
+        bctrl: YCOR:DOG:117:BCTRL
+        bdes: YCOR:DOG:117:BDES
+        bmax: YCOR:DOG:117:BMAX
+        bmin: YCOR:DOG:117:BMIN
+        ctrl: YCOR:DOG:117:CTRL
       control_name: YCOR:DOG:117
     metadata:
       area: DOG

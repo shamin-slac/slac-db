@@ -66,3 +66,32 @@ magnets:
       l_eff: 0.0
       sum_l_meters: 3159.209
       type: YCOR
+screens:
+  OTRSPDMP:
+    controls_information:
+      PVs:
+        filter_1_control: PROF:SLTD:897:FLT1_CTRL
+        filter_1_status: PROF:SLTD:897:FLT1_STS
+        filter_2_control: PROF:SLTD:897:FLT2_CTRL
+        filter_2_status: PROF:SLTD:897:FLT2_STS
+        image: PROF:SLTD:897:Image:ArrayData
+        lamp_power: PROF:SLTD:897:TGT_LAMP_PWR
+        n_bits: PROF:SLTD:897:N_OF_BITS
+        n_col: PROF:SLTD:897:Image:ArraySize1_RBV
+        n_row: PROF:SLTD:897:Image:ArraySize0_RBV
+        orient_x: PROF:SLTD:897:X_ORIENT
+        orient_y: PROF:SLTD:897:Y_ORIENT
+        ref_rate: PROF:SLTD:897:ArrayRate_RBV
+        ref_rate_vme: PROF:SLTD:897:FRAME_RATE
+        resolution: PROF:SLTD:897:RESOLUTION
+        sys_type: PROF:SLTD:897:SYS_TYPE
+        target_control: PROF:SLTD:897:PNEUMATIC
+        target_status: PROF:SLTD:897:TGT_STS
+      control_name: PROF:SLTD:897
+    metadata:
+      area: SLTD
+      beam_path:
+      - SC_BSYD
+      - SC_BSYD2
+      sum_l_meters: 3213.872
+      type: PROF

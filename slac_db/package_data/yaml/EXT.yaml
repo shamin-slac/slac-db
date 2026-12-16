@@ -110,7 +110,14 @@ magnets:
       type: QUAD
   XCX01:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: XCOR:EXT:282:BACT
+        bcon: XCOR:EXT:282:BCON
+        bctrl: XCOR:EXT:282:BCTRL
+        bdes: XCOR:EXT:282:BDES
+        bmax: XCOR:EXT:282:BMAX
+        bmin: XCOR:EXT:282:BMIN
+        ctrl: XCOR:EXT:282:CTRL
       control_name: XCOR:EXT:282
     metadata:
       area: EXT
@@ -136,7 +143,14 @@ magnets:
       type: XCOR
   YCX02:
     controls_information:
-      PVs: {}
+      PVs:
+        bact: YCOR:EXT:667:BACT
+        bcon: YCOR:EXT:667:BCON
+        bctrl: YCOR:EXT:667:BCTRL
+        bdes: YCOR:EXT:667:BDES
+        bmax: YCOR:EXT:667:BMAX
+        bmin: YCOR:EXT:667:BMIN
+        ctrl: YCOR:EXT:667:CTRL
       control_name: YCOR:EXT:667
     metadata:
       area: EXT

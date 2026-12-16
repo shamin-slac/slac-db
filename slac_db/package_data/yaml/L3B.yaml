@@ -607,10 +607,7 @@ lblms:
       type: LBLM
   LBLM09A:
     controls_information:
-      PVs:
-        bypass: LBLM:L3B:3578:A:FAST_AMP_BYP
-        gain: LBLM:L3B:3578:A:FAST_AMP_GAIN
-        i0_loss: LBLM:L3B:3578:A:I0_LOSS
+      PVs: {}
       control_name: LBLM:L3B:3578:A
     metadata:
       area: L3B

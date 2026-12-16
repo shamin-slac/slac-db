@@ -24,7 +24,8 @@ def verify_address(address):
         selection = s.select_one_or_none(
             sqlalchemy.select(s.t.addresses.c.address).where(
                 s.t.addresses.c.address == address
-            )
+            ),
+            None,
         )
         if selection is None:
             return []

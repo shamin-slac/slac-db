@@ -1151,14 +1151,7 @@ magnets:
       type: QUAD
   XCBP13:
     controls_information:
-      PVs:
-        bact: XCOR:BPN13:406:BACT
-        bcon: XCOR:BPN13:406:BCON
-        bctrl: XCOR:BPN13:406:BCTRL
-        bdes: XCOR:BPN13:406:BDES
-        bmax: XCOR:BPN13:406:BMAX
-        bmin: XCOR:BPN13:406:BMIN
-        ctrl: XCOR:BPN13:406:CTRL
+      PVs: {}
       control_name: XCOR:BPN13:406
     metadata:
       area: BYP
@@ -1184,14 +1177,7 @@ magnets:
       type: XCOR
   XCBP14:
     controls_information:
-      PVs:
-        bact: XCOR:BPN14:406:BACT
-        bcon: XCOR:BPN14:406:BCON
-        bctrl: XCOR:BPN14:406:BCTRL
-        bdes: XCOR:BPN14:406:BDES
-        bmax: XCOR:BPN14:406:BMAX
-        bmin: XCOR:BPN14:406:BMIN
-        ctrl: XCOR:BPN14:406:CTRL
+      PVs: {}
       control_name: XCOR:BPN14:406
     metadata:
       area: BYP
@@ -1217,14 +1203,7 @@ magnets:
       type: XCOR
   XCBP15:
     controls_information:
-      PVs:
-        bact: XCOR:BPN15:406:BACT
-        bcon: XCOR:BPN15:406:BCON
-        bctrl: XCOR:BPN15:406:BCTRL
-        bdes: XCOR:BPN15:406:BDES
-        bmax: XCOR:BPN15:406:BMAX
-        bmin: XCOR:BPN15:406:BMIN
-        ctrl: XCOR:BPN15:406:CTRL
+      PVs: {}
       control_name: XCOR:BPN15:406
     metadata:
       area: BYP
@@ -1250,14 +1229,7 @@ magnets:
       type: XCOR
   XCBP16:
     controls_information:
-      PVs:
-        bact: XCOR:BPN16:406:BACT
-        bcon: XCOR:BPN16:406:BCON
-        bctrl: XCOR:BPN16:406:BCTRL
-        bdes: XCOR:BPN16:406:BDES
-        bmax: XCOR:BPN16:406:BMAX
-        bmin: XCOR:BPN16:406:BMIN
-        ctrl: XCOR:BPN16:406:CTRL
+      PVs: {}
       control_name: XCOR:BPN16:406
     metadata:
       area: BYP
@@ -1712,14 +1684,7 @@ magnets:
       type: XCOR
   YCBP13:
     controls_information:
-      PVs:
-        bact: YCOR:BPN13:409:BACT
-        bcon: YCOR:BPN13:409:BCON
-        bctrl: YCOR:BPN13:409:BCTRL
-        bdes: YCOR:BPN13:409:BDES
-        bmax: YCOR:BPN13:409:BMAX
-        bmin: YCOR:BPN13:409:BMIN
-        ctrl: YCOR:BPN13:409:CTRL
+      PVs: {}
       control_name: YCOR:BPN13:409
     metadata:
       area: BYP
@@ -1745,14 +1710,7 @@ magnets:
       type: YCOR
   YCBP14:
     controls_information:
-      PVs:
-        bact: YCOR:BPN14:409:BACT
-        bcon: YCOR:BPN14:409:BCON
-        bctrl: YCOR:BPN14:409:BCTRL
-        bdes: YCOR:BPN14:409:BDES
-        bmax: YCOR:BPN14:409:BMAX
-        bmin: YCOR:BPN14:409:BMIN
-        ctrl: YCOR:BPN14:409:CTRL
+      PVs: {}
       control_name: YCOR:BPN14:409
     metadata:
       area: BYP
@@ -1778,14 +1736,7 @@ magnets:
       type: YCOR
   YCBP15:
     controls_information:
-      PVs:
-        bact: YCOR:BPN15:409:BACT
-        bcon: YCOR:BPN15:409:BCON
-        bctrl: YCOR:BPN15:409:BCTRL
-        bdes: YCOR:BPN15:409:BDES
-        bmax: YCOR:BPN15:409:BMAX
-        bmin: YCOR:BPN15:409:BMIN
-        ctrl: YCOR:BPN15:409:CTRL
+      PVs: {}
       control_name: YCOR:BPN15:409
     metadata:
       area: BYP
@@ -1811,14 +1762,7 @@ magnets:
       type: YCOR
   YCBP16:
     controls_information:
-      PVs:
-        bact: YCOR:BPN16:409:BACT
-        bcon: YCOR:BPN16:409:BCON
-        bctrl: YCOR:BPN16:409:BCTRL
-        bdes: YCOR:BPN16:409:BDES
-        bmax: YCOR:BPN16:409:BMAX
-        bmin: YCOR:BPN16:409:BMIN
-        ctrl: YCOR:BPN16:409:CTRL
+      PVs: {}
       control_name: YCOR:BPN16:409
     metadata:
       area: BYP
