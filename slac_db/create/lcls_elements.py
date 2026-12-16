@@ -24,8 +24,6 @@ ORACLE_TO_YAML_TYPE_MAP = {
 
 _ORACLE_TNS      = 'slacprod' # name/connection of Oracle DB on prod
 _ORACLE_USERNAME = 'lcls_read'
-# sql query to get only active devices
-_ORACLE_ACTIVE_QUERY = "select * from lcls_infrastructure.V_LCLS_ELEMENTS_DIAG"
 
 # Mapping oracle column (V_LCLS_ELEMENTS_REPORT) to -> web headers.
 # Order matches the web lcls_elements.csv.
@@ -168,7 +166,7 @@ def _ref_column(col, header):
     return expr.label(header)
 
 
-# Curated lcls_elements query with inactive devices kept; left join keeps elements with no beampath.
+# Curated lcls_elements query with inactive devices kept.
 _ORACLE_QUERY = (
     select(*(_ref_column(col, header) for col, header in _ORACLE_TO_REFERENCE.items()))
     .select_from(
